@@ -1,0 +1,12 @@
+# R workspace and history
+.RData
+.RHistory
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Environment variables
+.env
+.env.local
